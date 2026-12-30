@@ -161,7 +161,3 @@ export default function ContactSection({ t }) {
     </section>
   );
 }
-      </div>
-    </section>
-  );
-}
